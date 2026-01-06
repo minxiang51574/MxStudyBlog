@@ -1,11 +1,11 @@
 module.exports = {
 	head: [
-		['link', {rel: 'icon', href: '/logo2.png'}]
+		['link', {rel: 'icon', href: ''}]
 	],
-	base: '/mxBlog/',
+	base: '/hlsBlog/',
 	locales: {
 		'/': {
-			title: 'mxBlog',
+			title: 'hlsBlog',
 			description: '不积硅步无以至千里'
 		}
 	},
@@ -116,9 +116,9 @@ module.exports = {
                     ],
                     '/openSource/':[
                         '',
-                        'mx-uniapp-template-v2',
-                        'mxAdminVue3',
-                        'qiankunExample'
+                        // 'mx-uniapp-template-v2',
+                        // 'mxAdminVue3',
+                        // 'qiankunExample'
                     ]
 				}
 			}

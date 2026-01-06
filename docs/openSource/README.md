@@ -1,7 +1,7 @@
 # Vue2管理系统一键配置crud提升效率300%
 > 本文主要基于element-ui深度封装，旨在快速完成列表查询、增删改查、弹窗表单。可以看到下面完整示例中包含了 Vue2后台管理系统中日常基本功能，代码量却非常少，可复用性非常高，6点下班美滋滋。
 
-[github地址](https://github.com/minxiang51574/mx-crud) 不断更新维护，如果对你有帮助，帮忙加个star~
+<!-- [github地址](https://github.com/minxiang51574/mx-crud) 不断更新维护，如果对你有帮助，帮忙加个star~ -->
 ## 一、完整示例
 
 ![image1.png](https://p6-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/d3d73b60ca7a4a2aaa5b6e4af9f68dbc~tplv-k3u1fbpfcp-watermark.image?)
@@ -557,5 +557,5 @@ import 'mx-crud/lib/mx-crud.css';
 ## 八、最后
 我更推荐的是屏幕前的你看懂封装的思路，几年前的我初次使用和浏览时，直呼666，算是小开了眼界；整个代码量不是很大，逻辑也比较简单，一两把游戏的时间足已；看懂之后增加日常业务开发需求的功能，信手拈来。将整体完全消化吸收，逐步拓展成公司组件库，妥妥的KPI，提高整体前端的开发效率。
 
-[github地址](https://github.com/minxiang51574/mx-crud) 不断更新维护，如果对你有帮助，帮忙加个star~
+<!-- [github地址](https://github.com/minxiang51574/mx-crud) 不断更新维护，如果对你有帮助，帮忙加个star~ -->
 

@@ -1,6 +1,6 @@
 ---
 home: true     // 是否使用Vuepress默认主题
-heroImage: /logo2.png
+heroImage: 
 actionText: 开始阅读 →
 actionLink: /bagu/
 # heroText: Welcome to hep.
